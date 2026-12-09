@@ -192,6 +192,7 @@
 - [ruby](#ruby)
 - [rust](#rust)
 - [scala](#scala)
+- [science](#science)
 - [scikit-learn](#scikit-learn)
 - [security](#security)
 - [security-tools](#security-tools)
@@ -287,6 +288,7 @@
 
 ## agent-skills 
 
+- [BubbleBrainBB/BB-Video](https://github.com/BubbleBrainBB/BB-Video) - An agent skill that makes videos in pure code — narrated explainers and product promos in 37 visual styles (whiteboard, ink-wash, shadow puppets, pixel art, isometric worlds, movie trailers, manga, an
 - [munvard/video-skill](https://github.com/munvard/video-skill) - Type /video in Claude Code and get a launch film for your app: motion design or 3D, with sound, checked frame by frame.
 - [gnawbit/tabretake](https://github.com/gnawbit/tabretake) - Create repeatable web app demos, README GIFs and 9:16 videos from editable JSON steps or existing screen recordings. Local CLI and Agent Skill for Claude Code, Codex and Cursor.
 - [op7418/guizang-product-video-skill](https://github.com/op7418/guizang-product-video-skill) - 归藏 product video skill：复用真实产品组件和设计语言，用代码制作软件更新宣传片。包含分镜文案、原创配乐、动作音效与视频渲染，支持 Claude Code 和 Codex。
@@ -748,6 +750,7 @@
 
 ## claude-code 
 
+- [BubbleBrainBB/BB-Video](https://github.com/BubbleBrainBB/BB-Video) - An agent skill that makes videos in pure code — narrated explainers and product promos in 37 visual styles (whiteboard, ink-wash, shadow puppets, pixel art, isometric worlds, movie trailers, manga, an
 - [munvard/video-skill](https://github.com/munvard/video-skill) - Type /video in Claude Code and get a launch film for your app: motion design or 3D, with sound, checked frame by frame.
 - [gnawbit/tabretake](https://github.com/gnawbit/tabretake) - Create repeatable web app demos, README GIFs and 9:16 videos from editable JSON steps or existing screen recordings. Local CLI and Agent Skill for Claude Code, Codex and Cursor.
 - [ruvnet/ruflo](https://github.com/ruvnet/ruflo) - 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federa
@@ -780,6 +783,7 @@
 
 ## claude-skills 
 
+- [BubbleBrainBB/BB-Video](https://github.com/BubbleBrainBB/BB-Video) - An agent skill that makes videos in pure code — narrated explainers and product promos in 37 visual styles (whiteboard, ink-wash, shadow puppets, pixel art, isometric worlds, movie trailers, manga, an
 - [munvard/video-skill](https://github.com/munvard/video-skill) - Type /video in Claude Code and get a launch film for your app: motion design or 3D, with sound, checked frame by frame.
 - [geekjourneyx/md2wechat-skill](https://github.com/geekjourneyx/md2wechat-skill) - 面向 AI Agent 的微信公众号创作与发布 CLI：Markdown 排版、AI 配图、预览与草稿创建；支持由浏览器 Agent 保存知乎、CSDN、头条未发布草稿。
 - [tt-a1i/archify](https://github.com/tt-a1i/archify) - Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso
@@ -2601,6 +2605,10 @@
 ## scala 
 
 - [chipsalliance/chisel](https://github.com/chipsalliance/chisel) - Chisel: A Modern Hardware Design Language
+
+## science 
+
+- [SeanWong17/Mammalia-tree](https://github.com/SeanWong17/Mammalia-tree) - DeepTime Mammalia：交互式哺乳纲演化树，3D 螺旋序幕 + D3.js 动态时间树，跨越 2 亿年 | Interactive mammalian phylogeny with 3D spiral intro & D3.js dynamic timetree spanning 200 Myr
 
 ## scikit-learn 
 
