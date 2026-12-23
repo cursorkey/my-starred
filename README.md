@@ -116,7 +116,7 @@
 
 ## Dart 
 
-- [The-Flash-7/open-note](https://github.com/The-Flash-7/open-note) - 一款跨平台智能笔记 Agent 应用，支持多格式笔记、本地知识库、AI 智能助手、向量语义检索 。
+- [The-Flash-7/open-note](https://github.com/The-Flash-7/open-note) - 一款跨平台智能笔记 Agent 应用，支持多格式笔记、本地文本导入、媒体音视频转笔记、会议录音、实时转录、本地知识库、向量语义检索、Harness引擎、多Agent专家、强本地专业问答模式。
 - [echo-loop/Echo-Loop](https://github.com/echo-loop/Echo-Loop) - Echo Loop 是最专业的英语精听 App，通过精听、跟读、盲听、复述和间隔复习，自动驱动你把每一段音频练懂、练熟、练到会说。
 - [wanghongenpin/proxypin](https://github.com/wanghongenpin/proxypin) - Open source free capture HTTP(S) traffic  software ProxyPin, supporting full platform systems
 - [sjjian/openhare](https://github.com/sjjian/openhare) - AI-powered desktop SQL client. Cross-platform. Built with Flutter.
@@ -625,6 +625,7 @@
 
 ## Rust 
 
+- [rokartur/rscode](https://github.com/rokartur/rscode) - Visual Studio Code, rebuilt in Rust
 - [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.
 - [Harrison-Yuan/Voxril](https://github.com/Harrison-Yuan/Voxril) - Offline AI voice changer & cover generator for macOS/Windows. Train your own voice with RVC v2, split vocals, convert, merge — 100% local. 开源离线 AI 变声/翻唱工具。
 - [sao-coding/locus](https://github.com/sao-coding/locus) - A fast, smooth database client for Windows. Built with Rust and GPUI.
