@@ -444,7 +444,7 @@
 - [browser-use/browser-harness](https://github.com/browser-use/browser-harness) - Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT.
 - [iflytek/skillhub](https://github.com/iflytek/skillhub) - Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy   on-premise with Docker or Kubernetes.
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - The agent that grows with you
-- [ArcReel/ArcReel](https://github.com/ArcReel/ArcReel) - AI Agent 驱动的开源可自部署视频工作台：将小说与剧本转为角色、场景、道具资产、分镜、视频和剪映草稿，支持跨镜头一致性、多供应商与费用追踪 | Self-hosted AI video workspace for stories, storyboards and short-form video production
+- [ArcReel/ArcReel](https://github.com/ArcReel/ArcReel) - Agent 驱动的开源 AI 视频创作工作台：将小说、剧本、商品素材或一句灵感转化为角色一致、过程可控、可继续编辑的视频与剪映草稿 | Agent-driven, open-source AI video creation workspace
 - [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) - Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
 - [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) - Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.
 - [HKUDS/nanobot](https://github.com/HKUDS/nanobot) - Your lightweight open-source personal agent.
@@ -1062,7 +1062,7 @@
 - [mailez-hq/mailez](https://github.com/mailez-hq/mailez) - Self-hosted mail server for your own domain: SMTP/IMAP/POP3, CardDAV/CalDAV, React webmail and admin console, one-command Docker Compose.
 - [gna1280072/LeePanel](https://github.com/gna1280072/LeePanel) - Linux VPS control panel free software open source
 - [tianma-if/edgeever](https://github.com/tianma-if/edgeever) - AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare 
-- [ArcReel/ArcReel](https://github.com/ArcReel/ArcReel) - AI Agent 驱动的开源可自部署视频工作台：将小说与剧本转为角色、场景、道具资产、分镜、视频和剪映草稿，支持跨镜头一致性、多供应商与费用追踪 | Self-hosted AI video workspace for stories, storyboards and short-form video production
+- [ArcReel/ArcReel](https://github.com/ArcReel/ArcReel) - Agent 驱动的开源 AI 视频创作工作台：将小说、剧本、商品素材或一句灵感转化为角色一致、过程可控、可继续编辑的视频与剪映草稿 | Agent-driven, open-source AI video creation workspace
 - [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to 
 - [alam00000/bentopdf](https://github.com/alam00000/bentopdf) - The Privacy First PDF Toolkit
 - [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) - ⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报
@@ -1115,6 +1115,7 @@
 - [Playa-Cyrene/Cyrene-Agent](https://github.com/Playa-Cyrene/Cyrene-Agent) - 一款开源、基于昔涟开发的桌面 AI 智能体/An open-source desktop AI agent based on Cyrene.
 - [Blue-B/Cueaxis](https://github.com/Blue-B/Cueaxis) - A free, local desktop app to extract subtitles (SRT) from video and translate them into any language — unlimited use, no signup, no cloud.
 - [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) - Create polished demo videos without editing skills. Mac/Windows/Linux
+- [ArcReel/ArcReel](https://github.com/ArcReel/ArcReel) - Agent 驱动的开源 AI 视频创作工作台：将小说、剧本、商品素材或一句灵感转化为角色一致、过程可控、可继续编辑的视频与剪映草稿 | Agent-driven, open-source AI video creation workspace
 - [blueberrycongee/CursorLens](https://github.com/blueberrycongee/CursorLens) - Create stunning screen recordings for free. Open-source, no subscriptions, no watermarks, and free for commercial use. An alternative to Screen Studio.
 - [blueberrycongee/Lumina-Note](https://github.com/blueberrycongee/Lumina-Note) - Lumina Note - A modern Markdown note-taking app with live preview, bidirectional links, and AI assistant
 - [agalwood/Motrix](https://github.com/agalwood/Motrix) - A full-featured download manager.
@@ -1646,7 +1647,7 @@
 
 - [Harrison-Yuan/Voxril](https://github.com/Harrison-Yuan/Voxril) - Offline AI voice changer & cover generator for macOS/Windows. Train your own voice with RVC v2, split vocals, convert, merge — 100% local. 开源离线 AI 变声/翻唱工具。
 - [LingyiChen-AI/huiyi](https://github.com/LingyiChen-AI/huiyi) - HuiYi (会译) — Free open-source offline AI meeting assistant for macOS, Windows & Android. Driver-free capture, live bilingual captions, speaker diarization, AI notes & Q&A, speak-back interpreting & fr
-- [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) - Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OC
+- [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) - A free, open-source screenshot tool and screen recorder for Windows and macOS. Take scrolling screenshots, annotate them, and pin them above other windows. Built-in tools include offline OCR and scree
 - [demo007x/Magpie](https://github.com/demo007x/Magpie) - 划词即理解的 AI 阅读工具 — Select text anywhere on macOS or windows system and get instant AI translate / explain / summarize in a floating bar. Tauri 2 + Rust + React
 - [ACAne0320/Tomoru](https://github.com/ACAne0320/Tomoru) - Live bilingual subtitles for anything your computer plays: videos, streams, games and meetings. Windows, macOS and Linux, running locally or in the cloud.
 - [leemysw/yovoice](https://github.com/leemysw/yovoice) - Open-source local AI audio & music studio for macOS & Windows. TTS, voice cloning, songs with lyrics, and multi-track scores — 100% offline, zero API fees.
@@ -1725,6 +1726,7 @@
 - [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, e
 - [browser-use/browser-harness](https://github.com/browser-use/browser-harness) - Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT.
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
+- [ArcReel/ArcReel](https://github.com/ArcReel/ArcReel) - Agent 驱动的开源 AI 视频创作工作台：将小说、剧本、商品素材或一句灵感转化为角色一致、过程可控、可继续编辑的视频与剪映草稿 | Agent-driven, open-source AI video creation workspace
 - [Thysrael/Horizon](https://github.com/Thysrael/Horizon) - 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
 - [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) - Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
 - [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) - Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.
@@ -2353,7 +2355,7 @@
 
 ## productivity 
 
-- [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) - Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OC
+- [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) - A free, open-source screenshot tool and screen recorder for Windows and macOS. Take scrolling screenshots, annotate them, and pin them above other windows. Built-in tools include offline OCR and scree
 - [demo007x/Magpie](https://github.com/demo007x/Magpie) - 划词即理解的 AI 阅读工具 — Select text anywhere on macOS or windows system and get instant AI translate / explain / summarize in a floating bar. Tauri 2 + Rust + React
 - [LLR6/LR-StudyPet](https://github.com/LLR6/LR-StudyPet) - 星梨 · 蓝色二次元学习桌宠 | Focus, spaced repetition, keyboard reactions, 60-second clipboard memory & desktop advice. Local-first, open source.
 - [shanghaiyangming/lighttranslate](https://github.com/shanghaiyangming/lighttranslate) - 轻译：Windows 划词翻译与英语查词工具，支持 DeepSeek、自带 API Key、流式译文和全局快捷键。MIT 开源。
@@ -2660,7 +2662,7 @@
 - [Trugamr/wol](https://github.com/Trugamr/wol) - 🦭 Wake up your devices with a single command or click. A Wake-On-LAN tool that works via CLI and web interface.
 - [mailez-hq/mailez](https://github.com/mailez-hq/mailez) - Self-hosted mail server for your own domain: SMTP/IMAP/POP3, CardDAV/CalDAV, React webmail and admin console, one-command Docker Compose.
 - [tianma-if/edgeever](https://github.com/tianma-if/edgeever) - AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare 
-- [ArcReel/ArcReel](https://github.com/ArcReel/ArcReel) - AI Agent 驱动的开源可自部署视频工作台：将小说与剧本转为角色、场景、道具资产、分镜、视频和剪映草稿，支持跨镜头一致性、多供应商与费用追踪 | Self-hosted AI video workspace for stories, storyboards and short-form video production
+- [ArcReel/ArcReel](https://github.com/ArcReel/ArcReel) - Agent 驱动的开源 AI 视频创作工作台：将小说、剧本、商品素材或一句灵感转化为角色一致、过程可控、可继续编辑的视频与剪映草稿 | Agent-driven, open-source AI video creation workspace
 - [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) - Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.
 - [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to 
 - [HKUDS/nanobot](https://github.com/HKUDS/nanobot) - Your lightweight open-source personal agent.
@@ -3030,7 +3032,7 @@
 
 - [Harrison-Yuan/Voxril](https://github.com/Harrison-Yuan/Voxril) - Offline AI voice changer & cover generator for macOS/Windows. Train your own voice with RVC v2, split vocals, convert, merge — 100% local. 开源离线 AI 变声/翻唱工具。
 - [LingyiChen-AI/huiyi](https://github.com/LingyiChen-AI/huiyi) - HuiYi (会译) — Free open-source offline AI meeting assistant for macOS, Windows & Android. Driver-free capture, live bilingual captions, speaker diarization, AI notes & Q&A, speak-back interpreting & fr
-- [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) - Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OC
+- [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) - A free, open-source screenshot tool and screen recorder for Windows and macOS. Take scrolling screenshots, annotate them, and pin them above other windows. Built-in tools include offline OCR and scree
 - [sao-coding/locus](https://github.com/sao-coding/locus) - A fast, smooth database client for Windows. Built with Rust and GPUI.
 - [ACAne0320/Tomoru](https://github.com/ACAne0320/Tomoru) - Live bilingual subtitles for anything your computer plays: videos, streams, games and meetings. Windows, macOS and Linux, running locally or in the cloud.
 - [Playa-Cyrene/Cyrene-Agent](https://github.com/Playa-Cyrene/Cyrene-Agent) - 一款开源、基于昔涟开发的桌面 AI 智能体/An open-source desktop AI agent based on Cyrene.
